@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matheus | Site Pessoal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Particles Background -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>Matheus<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                <li><a href="#trajetoria" class="nav-link">Trajetória</a></li>
+                <li><a href="#projetos" class="nav-link">Projetos</a></li>
+                <li><a href="#hobbies" class="nav-link">Hobbies</a></li>
+                <li><a href="#rotina" class="nav-link">Rotina</a></li>
+                <li><a href="#objetivos" class="nav-link">Objetivos</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">Olá, eu sou</p>
+                <h1 class="hero-name">
+                    <span class="name-line">Matheus</span>
+                    <span class="name-line accent">Gabriel Straiotto</span>
+                </h1>
+                <div class="typewriter-container">
+                    <span class="typewriter-label">$ </span>
+                    <span class="typewriter" id="typewriter"></span>
+                    <span class="cursor">|</span>
+                </div>
+                <p class="hero-description">
+                    Estudante de tecnologia apaixonado por desenvolvimento web, Python e inovação. 
+                    Construindo o futuro, uma linha de código por vez.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projetos" class="btn btn-primary">
+                        <i class="fas fa-rocket"></i> Ver Projetos
+                    </a>
+                    <a href="#contato" class="btn btn-outline">
+                        <i class="fas fa-envelope"></i> Contato
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-target="14">0</span>+
+                        <span class="stat-label">Repositórios</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="3">0</span>+
+                        <span class="stat-label">Linguagens</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="100">0</span>%
+                        <span class="stat-label">Dedicação</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="avatar-container">
+                    <div class="avatar-ring"></div>
+                    <div class="avatar-placeholder">
+                        <i class="fas fa-user-astronaut"></i>
+                    </div>
+                    <div class="floating-icons">
+                        <span class="float-icon" style="--delay: 0s; --x: -80px; --y: -60px;"><i class="fab fa-python"></i></span>
+                        <span class="float-icon" style="--delay: 1s; --x: 80px; --y: -40px;"><i class="fab fa-js-square"></i></span>
+                        <span class="float-icon" style="--delay: 2s; --x: -60px; --y: 70px;"><i class="fab fa-html5"></i></span>
+                        <span class="float-icon" style="--delay: 3s; --x: 70px; --y: 60px;"><i class="fab fa-github"></i></span>
+                        <span class="float-icon" style="--delay: 0.5s; --x: 0px; --y: -90px;"><i class="fas fa-code"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#sobre">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Role para baixo</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Sobre Mim -->
+    <section class="section" id="sobre">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <span class="title-icon"><i class="fas fa-user"></i></span>
+                Sobre Mim
+            </h2>
+            <div class="about-grid animate-on-scroll">
+                <div class="about-text">
+                    <p class="about-intro">
+                        <span class="highlight">E aí! 👋</span> Meu nome é <strong>Matheus Gabriel Straiotto</strong>, 
+                        sou estudante de tecnologia e um entusiasta do mundo da programação.
+                    </p>
+                    <p>
+                        Desde que descobri o mundo do código, me apaixonei pela capacidade de criar 
+                        soluções e transformar ideias em realidade. Sou curioso por natureza, sempre 
+                        buscando aprender algo novo — seja uma linguagem de programação, um framework 
+                        diferente ou uma técnica que nunca vi antes.
+                    </p>
+                    <p>
+                        Acredito que a tecnologia tem o poder de mudar o mundo, e quero fazer parte 
+                        dessa transformação. Quando não estou codando, provavelmente estou jogando, 
+                        assistindo séries ou explorando novos conteúdos sobre tech.
+                    </p>
+                    <div class="about-tags">
+                        <span class="tag"><i class="fas fa-map-marker-alt"></i> Brasil</span>
+                        <span class="tag"><i class="fas fa-graduation-cap"></i> Estudante de Tecnologia</span>
+                        <span class="tag"><i class="fas fa-heart"></i> Dev Apaixonado</span>
+                        <span class="tag"><i class="fas fa-gamepad"></i> Gamer</span>
+                    </div>
+                </div>
+                <div class="about-skills">
+                    <h3>Tech Stack</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                            <div class="skill-bar"><div class="skill-fill" data-level="85"></div></div>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fab fa-js-square"></i>
+                            <span>JavaScript</span>
+                            <div class="skill-bar"><div class="skill-fill" data-level="65"></div></div>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML/CSS</span>
+                            <div class="skill-bar"><div class="skill-fill" data-level="75"></div></div>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fas fa-bolt"></i>
+                            <span>FastAPI</span>
+                            <div class="skill-bar"><div class="skill-fill" data-level="70"></div></div>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git/GitHub</span>
+                            <div class="skill-bar"><div class="skill-fill" data-level="80"></div></div>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fas fa-database"></i>
+                            <span>SQL</span>
+                            <div class="skill-bar"><div class="skill-fill" data-level="60"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trajetória -->
+    <section class="section section-alt" id="trajetoria">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <span class="title-icon"><i class="fas fa-road"></i></span>
+                Trajetória
+            </h2>
+            <div class="timeline animate-on-scroll">
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="fas fa-star"></i></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2026 - Presente</span>
+                        <h3>Desenvolvimento de Projetos Pessoais</h3>
+                        <p>
+                            Criação de diversos projetos no GitHub incluindo Web Games, 
+                            calculadoras, analisadores de mídia com IA, sistemas de chat 
+                            e muito mais. Mais de 14 repositórios públicos.
+                        </p>
+                        <div class="timeline-tags">
+                            <span>Python</span>
+                            <span>FastAPI</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="fas fa-laptop-code"></i></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2026</span>
+                        <h3>Projetos com FastAPI</h3>
+                        <p>
+                            Aprofundamento em desenvolvimento backend com FastAPI, 
+                            criação de APIs RESTful e integração com bancos de dados. 
+                            Experiência com templates e arquitetura de microsserviços.
+                        </p>
+                        <div class="timeline-tags">
+                            <span>FastAPI</span>
+                            <span>REST API</span>
+                            <span>Backend</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="fas fa-brain"></i></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2026</span>
+                        <h3>Inteligência Artificial e Análise</h3>
+                        <p>
+                            Desenvolvimento do projeto "Analisador" — sistema capaz de 
+                            analisar arquivos de imagem, vídeo e áudio, gerando resultados 
+                            em formato JSON. Exploração de visão computacional.
+                        </p>
+                        <div class="timeline-tags">
+                            <span>IA</span>
+                            <span>Computer Vision</span>
+                            <span>JSON</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="fas fa-rocket"></i></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2026</span>
+                        <h3>Início da Jornada na Programação</h3>
+                        <p>
+                            Primeiros passos no mundo do código, aprendendo lógica de programação, 
+                            estruturas de dados e desenvolvimento web. Criação da conta no GitHub 
+                            e início dos estudos autodidatas.
+                        </p>
+                        <div class="timeline-tags">
+                            <span>Lógica</span>
+                            <span>Git</span>
+                            <span>Fundamentos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projetos -->
+    <section class="section" id="projetos">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <span class="title-icon"><i class="fas fa-code"></i></span>
+                Projetos
+            </h2>
+            <div class="projects-filter animate-on-scroll">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="python">Python</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="ia">IA</button>
+            </div>
+            <div class="projects-grid animate-on-scroll">
+                <div class="project-card" data-category="web">
+                    <div class="project-header">
+                        <i class="fas fa-folder-open"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/GabrielStraiottoF/Web_Game" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3>Web Game</h3>
+                    <p>Jogo web interativo desenvolvido com tecnologias frontend. Uma experiência divertida direto no navegador!</p>
+                    <div class="project-tech">
+                        <span>JavaScript</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="ia">
+                    <div class="project-header">
+                        <i class="fas fa-folder-open"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/GabrielStraiottoF/AnalisadorAnalisa" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3>Analisador de Mídia</h3>
+                    <p>Analisa arquivos de imagem, vídeo e áudio e retorna os resultados em formato JSON. Powered by IA!</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>IA</span>
+                        <span>JSON</span>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="python">
+                    <div class="project-header">
+                        <i class="fas fa-folder-open"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/GabrielStraiottoF/Code-Orbit" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3>Code Orbit</h3>
+                    <p>Projeto inovador que explora conceitos de programação e desenvolvimento de software.</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Backend</span>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="python">
+                    <div class="project-header">
+                        <i class="fas fa-folder-open"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/GabrielStraiottoF/TechBrigde" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3>TechBridge</h3>
+                    <p>Ponte tecnológica conectando soluções e ideias inovadoras no mundo do desenvolvimento.</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Tech</span>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="python">
+                    <div class="project-header">
+                        <i class="fas fa-folder-open"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/GabrielStraiottoF/chat-viagens" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3>Chat Viagens</h3>
+                    <p>Chatbot inteligente para planejamento de viagens. Converse e descubra novos destinos!</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Chat</span>
+                        <span>IA</span>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="web">
+                    <div class="project-header">
+                        <i class="fas fa-folder-open"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/GabrielStraiottoF/Calculadora_simples" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3>Calculadora Simples</h3>
+                    <p>Calculadora funcional e elegante. Um clássico projeto para dominar os fundamentos!</p>
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JS</span>
+                    </div>
+                </div>
+            </div>
+            <div class="projects-cta animate-on-scroll">
+                <a href="https://github.com/GabrielStraiottoF" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                    <i class="fab fa-github"></i> Ver todos no GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hobbies -->
+    <section class="section section-alt" id="hobbies">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <span class="title-icon"><i class="fas fa-heart"></i></span>
+                Hobbies & Interesses
+            </h2>
+            <div class="hobbies-grid animate-on-scroll">
+                <div class="hobby-card">
+                    <div class="hobby-icon"><i class="fas fa-gamepad"></i></div>
+                    <h3>Games</h3>
+                    <p>Jogos são minha paixão! Gosto de explorar mundos virtuais, desafios estratégicos e jogos competitivos. De RPGs a FPS, sempre há algo novo para jogar.</p>
+                    <div class="hobby-tags">
+                        <span>🎮 FPS</span>
+                        <span>⚔️ RPG</span>
+                        <span>🏆 Competitivo</span>
+                    </div>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon"><i class="fas fa-film"></i></div>
+                    <h3>Filmes & Séries</h3>
+                    <p>Fã de ficção científica, ação e suspense. Sempre acompanhando os últimos lançamentos e maratonando séries épicas nos fins de semana.</p>
+                    <div class="hobby-tags">
+                        <span>🚀 Sci-Fi</span>
+                        <span>🎬 Ação</span>
+                        <span>🎭 Suspense</span>
+                    </div>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon"><i class="fas fa-music"></i></div>
+                    <h3>Música</h3>
+                    <p>A trilha sonora perfeita para codar! Curto diversos estilos, desde lo-fi para concentração até rock para momentos de energia.</p>
+                    <div class="hobby-tags">
+                        <span>🎵 Lo-Fi</span>
+                        <span>🎸 Rock</span>
+                        <span>🎧 Eletrônica</span>
+                    </div>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Tecnologia</h3>
+                    <p>Sempre explorando novidades do mundo tech. De novas linguagens a ferramentas de IA, a tecnologia me fascina e motiva a aprender mais.</p>
+                    <div class="hobby-tags">
+                        <span>🤖 IA</span>
+                        <span>💻 Dev</span>
+                        <span>🔧 Open Source</span>
+                    </div>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon"><i class="fas fa-book"></i></div>
+                    <h3>Aprendizado</h3>
+                    <p>Curioso por natureza, estou sempre aprendendo algo novo. Tutoriais, documentações, cursos online — tudo é oportunidade de crescer.</p>
+                    <div class="hobby-tags">
+                        <span>📚 Cursos</span>
+                        <span>🎓 Autodidta</span>
+                        <span>🧠 Conhecimento</span>
+                    </div>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon"><i class="fas fa-users"></i></div>
+                    <h3>Comunidade</h3>
+                    <p>Participar de comunidades de desenvolvedores, trocar ideias e contribuir com projetos. Colaboração é a chave para evoluir!</p>
+                    <div class="hobby-tags">
+                        <span>🤝 Colaboração</span>
+                        <span>💬 Discord</span>
+                        <span>🌐 Open Source</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rotina -->
+    <section class="section" id="rotina">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <span class="title-icon"><i class="fas fa-clock"></i></span>
+                Minha Rotina
+            </h2>
+            <div class="routine-container animate-on-scroll">
+                <div class="routine-timeline">
+                    <div class="routine-item">
+                        <div class="routine-time">☀️ Manhã</div>
+                        <div class="routine-content">
+                            <h3>Estudo & Aprendizado</h3>
+                            <p>Começo o dia revisando conteúdos, assistindo aulas e estudando novas tecnologias. É quando minha mente está mais fresca para absorver conhecimento.</p>
+                            <div class="routine-icons">
+                                <i class="fas fa-book-open"></i>
+                                <i class="fas fa-coffee"></i>
+                                <i class="fas fa-brain"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="routine-item">
+                        <div class="routine-time">🌤️ Tarde</div>
+                        <div class="routine-content">
+                            <h3>Coding & Projetos</h3>
+                            <p>Hora de colocar a mão na massa! Desenvolvo projetos pessoais, contribuo em repositórios e pratico programação. Python, JavaScript, FastAPI — sempre tem algo novo para construir.</p>
+                            <div class="routine-icons">
+                                <i class="fas fa-code"></i>
+                                <i class="fab fa-github"></i>
+                                <i class="fas fa-terminal"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="routine-item">
+                        <div class="routine-time">🌙 Noite</div>
+                        <div class="routine-content">
+                            <h3>Lazer & Descanso</h3>
+                            <p>Tempo para relaxar! Jogo online com amigos, assisto séries, ouço música ou simplesmente navego pela internet descobrindo coisas interessantes.</p>
+                            <div class="routine-icons">
+                                <i class="fas fa-gamepad"></i>
+                                <i class="fas fa-tv"></i>
+                                <i class="fas fa-headphones"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="routine-quote">
+                    <blockquote>
+                        <i class="fas fa-quote-left"></i>
+                        "A vida é uma jornada de aprendizado constante. Cada dia é uma oportunidade de evoluir, criar algo novo e se divertir no processo."
+                        <i class="fas fa-quote-right"></i>
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Objetivos -->
+    <section class="section section-alt" id="objetivos">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <span class="title-icon"><i class="fas fa-bullseye"></i></span>
+                Objetivos para o Futuro
+            </h2>
+            <div class="goals-container animate-on-scroll">
+                <div class="goal-card goal-featured">
+                    <div class="goal-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Carreira em Desenvolvimento</h3>
+                    <p>Me tornar um desenvolvedor fullstack completo, dominando tanto o frontend quanto o backend. Quero trabalhar em projetos que impactem a vida das pessoas e contribuir para o crescimento da tecnologia.</p>
+                    <div class="goal-progress">
+                        <div class="goal-bar" data-progress="40"></div>
+                        <span>Em andamento</span>
+                    </div>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-icon"><i class="fas fa-brain"></i></div>
+                    <h3>Especialização em IA</h3>
+                    <p>Aprofundar meus conhecimentos em Inteligência Artificial e Machine Learning. A IA está transformando o mundo e quero estar na linha de frente dessa revolução.</p>
+                    <div class="goal-progress">
+                        <div class="goal-bar" data-progress="25"></div>
+                        <span>Iniciando</span>
+                    </div>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Formação Acadêmica</h3>
+                    <p>Completar minha formação em tecnologia com excelência, obtendo certificações relevantes e construindo uma base sólida de conhecimento técnico e teórico.</p>
+                    <div class="goal-progress">
+                        <div class="goal-bar" data-progress="35"></div>
+                        <span>Em progresso</span>
+                    </div>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-icon"><i class="fas fa-globe"></i></div>
+                    <h3>Impacto Global</h3>
+                    <p>Criar projetos open source que ajudem desenvolvedores ao redor do mundo. Contribuir para comunidades e inspirar outros a seguirem o caminho da tecnologia.</p>
+                    <div class="goal-progress">
+                        <div class="goal-bar" data-progress="15"></div>
+                        <span>Planejando</span>
+                    </div>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-icon"><i class="fas fa-briefcase"></i></div>
+                    <h3>Experiência Profissional</h3>
+                    <p>Conquistar oportunidades em empresas de tecnologia, participar de hackathons e construir um portfólio impressionante que demonstre minhas habilidades.</p>
+                    <div class="goal-progress">
+                        <div class="goal-bar" data-progress="20"></div>
+                        <span>Buscando</span>
+                    </div>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Equilíbrio & Felicidade</h3>
+                    <p>Manter um equilíbrio saudável entre trabalho, estudo e lazer. Crescer profissionalmente sem esquecer de viver, se divertir e curtir cada momento.</p>
+                    <div class="goal-progress">
+                        <div class="goal-bar" data-progress="60"></div>
+                        <span>Sempre em foco</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="section" id="contato">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <span class="title-icon"><i class="fas fa-paper-plane"></i></span>
+                Contato
+            </h2>
+            <div class="contact-container animate-on-scroll">
+                <div class="contact-info">
+                    <h3>Vamos conversar!</h3>
+                    <p>Tem uma ideia, um projeto ou simplesmente quer trocar uma ideia sobre tecnologia? Não hesite em entrar em contato!</p>
+                    <div class="contact-links">
+                        <a href="https://github.com/GabrielStraiottoF" target="_blank" rel="noopener noreferrer" class="contact-link">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                            <small>@GabrielStraiottoF</small>
+                        </a>
+                        <a href="mailto:projetoverdesti@gmail.com" class="contact-link">
+                            <i class="fas fa-envelope"></i>
+                            <span>Email</span>
+                            <small>projetoverdesti@gmail.com</small>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-terminal">
+                    <div class="terminal-header">
+                        <div class="terminal-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="terminal-title">matheus@portfolio ~ $</span>
+                    </div>
+                    <div class="terminal-body">
+                        <p><span class="terminal-prompt">$</span> whoami</p>
+                        <p class="terminal-output">Matheus Gabriel Straiotto</p>
+                        <p><span class="terminal-prompt">$</span> cat interesses.txt</p>
+                        <p class="terminal-output">Python, JavaScript, FastAPI, IA, Web Dev</p>
+                        <p><span class="terminal-prompt">$</span> echo $STATUS</p>
+                        <p class="terminal-output">Aberto a oportunidades e colaborações! 🚀</p>
+                        <p><span class="terminal-prompt">$</span> <span class="terminal-cursor">_</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>Matheus<span class="logo-bracket">/&gt;</span>
+                </div>
+                <p class="footer-text">
+                    Feito com <span class="heart">❤️</span> e muito <span class="coffee">☕</span> | 2026
+                </p>
+                <div class="footer-social">
+                    <a href="https://github.com/GabrielStraiottoF" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                    <a href="mailto:projetoverdesti@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="back-to-top" aria-label="Voltar ao topo">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
